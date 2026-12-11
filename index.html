@@ -1,636 +1,432 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <title>Resume</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
-    <link rel="stylesheet" href="./style.css">
-    <style>
-        span.department {
-            padding-left: 2%;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>許順筌 Justin Hsu｜解決方案架構師・一人產品團隊</title>
+<meta name="description" content="橫跨售前、系統架構、前後端、UI/UX、雲端與地端維運，12 年把想法做成正式上線的系統。台北／可遠端，歡迎技術交流與合作。">
+<link rel="canonical" href="https://justinhsu0320.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justinhsu0320.github.io/">
+<meta property="og:title" content="許順筌 Justin Hsu｜解決方案架構師・一人產品團隊">
+<meta property="og:description" content="橫跨售前、系統架構、前後端、UI/UX、雲端與地端維運，12 年把想法做成正式上線的系統。台北／可遠端，歡迎技術交流與合作。">
+<meta property="og:image" content="https://justinhsu0320.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3F1EC">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Barlow+Semi+Condensed:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2F5BD3}a:hover{color:#16202E}
+:focus-visible{outline:2px solid #2F5BD3;outline-offset:3px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.skip{position:absolute;left:-9999px;top:12px;z-index:10;background:#16202E;color:#F3F1EC;padding:12px 16px;font-weight:700}
+.skip:focus{left:12px}
+@media (max-width: 640px){.thead{display:none!important}}
+@media (max-width: 520px){.tblock{grid-template-columns:1fr!important}.tblock>div{border-right:0!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"許順筌","alternateName":"Justin Hsu","jobTitle":"Solution Architect","url":"https://justinhsu0320.github.io/","email":"mailto:howareu520@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Taipei","addressCountry":"TW"},"sameAs":["https://github.com/JustinHsu0320"]}
+</script>
 </head>
-
 <body>
-    <!-- partial:index.partial.html -->
-    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700,900,400italic,700italic,900italic|Droid+Serif:400,700,400italic,700italic"
-        rel="stylesheet" type="text/css">
-    <div class="resume-wrapper">
-        <section class="intro">
-            <figure class="profile-box">
-                <img src="images/selfie.jpg" alt="Hello !" title="Hello !">
-            </figure>
-            <div class="contact-box">
-                <dl class="intro">
-                    <dt>Name</dt>
-                    <dd>許順筌 Justin</dd>
-                    <dt>Call</dt>
-                    <dd>0933-460***</dd>
-                    <dt>Email</dt>
-                    <dd>howareu520@gmail.com</dd>
-                    <dt>Residence</dt>
-                    <dd>Sanzhi, New Taipei City</dd>
-                    <dt>Birth</dt>
-                    <dd>1990-03-20</dd>
-                    <dt>Seniority</dt>
-                    <dd id="seniority">
-                        <script>
-                            var from = new Date('2014/06/15 00:00:00').getTime();
-                            var now = new Date().getTime();
-                            var seniority = Number.parseFloat((now - from) / 1000 / 86400 / 365).toFixed(1);
-                            document.querySelector("#seniority").innerHTML = seniority + "  years";
-                        </script>
-                    </dd>
-                    <dt>Updated At</dt>
-                    <dd>2024-02-17</dd>
-                </dl>
-            </div>
-            <div class="social-box">
-                <ul class="intro">
-                    <li>
-                        <a href="https://onedrive.live.com/view.aspx?resid=93BE4A39C657F424%21110&id=documents onenote:https://d.docs.live.net/93be4a39c657f424/Documents/順筌%20的筆記本/" title="OneNote" targer="_blank">
-                            <?xml version="1.0" encoding="UTF-8"?>
-                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 50 50" version="1.1">
-                                <path d="M28.875 0a.466.466 0 0 0-.063.031l-28 5.313a1 1 0 0 0-.812 1v37.312a1 1 0 0 0 .813 1l28 5.313c.289.054.59-.02.82-.207.226-.188.363-.465.367-.762v-3h18c1.094 0 2-.906 2-2V33c0-.36-.11-.707-.281-1 .172-.293.281-.64.281-1V20c0-.36-.11-.707-.281-1 .172-.293.281-.64.281-1V7c0-1.094-.906-2-2-2H30V1a1.004 1.004 0 0 0-1.125-1zM28 2.188v3.5a1.025 1.025 0 0 0 0 .593v38.532a1.016 1.016 0 0 0 0 .406v2.593L2 42.844V7.156zM30 7h18v11h-4.094a1 1 0 0 0-.812.5v.031c-.13.227-.16.496-.094.75v12.407a1.025 1.025 0 0 0 0 .593V44H30v-7h8v-2h-8v-3h8v-2h-8v-3h8v-2h-8v-3h8v-2h-8v-3h8v-2h-8zM6.531 15.688V34.25h3.5V24.031c0-1.347-.031-2.343-.094-3H10c.152.348.414.88.813 1.563l6.75 11.656h3.75V15.687h-3.5v10.25c0 1.27.03 2.13.093 2.563h-.031c-.25-.5-.547-.992-.844-1.5l-6.5-11.313zM45 20h3v11h-3zm0 13h3v11h-3z"
-                                    id="surface1" />
-                                <metadata>
-                                    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-                                        <rdf:Description about="https://iconscout.com/legal#licenses" dc:title="microsoft,onenote" dc:description="microsoft,onenote"
-                                            dc:publisher="Iconscout" dc:date="2017-12-09" dc:format="image/svg+xml" dc:language="en">
-                                            <dc:creator>
-                                                <rdf:Bag>
-                                                    <rdf:li>Icons8</rdf:li>
-                                                </rdf:Bag>
-                                            </dc:creator>
-                                        </rdf:Description>
-                                    </rdf:RDF>
-                                </metadata>
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/JustinHsu0320" class="github" title="GitHub" targer="_blank">
-                            <svg viewbox="0 0 512 512">
-                                <path d="M256 70.7c-102.6 0-185.9 83.2-185.9 185.9 0 82.1 53.3 151.8 127.1 176.4 9.3 1.7 12.3-4 12.3-8.9V389.4c-51.7 11.3-62.5-21.9-62.5-21.9 -8.4-21.5-20.6-27.2-20.6-27.2 -16.9-11.5 1.3-11.3 1.3-11.3 18.7 1.3 28.5 19.2 28.5 19.2 16.6 28.4 43.5 20.2 54.1 15.4 1.7-12 6.5-20.2 11.8-24.9 -41.3-4.7-84.7-20.6-84.7-91.9 0-20.3 7.3-36.9 19.2-49.9 -1.9-4.7-8.3-23.6 1.8-49.2 0 0 15.6-5 51.1 19.1 14.8-4.1 30.7-6.2 46.5-6.3 15.8 0.1 31.7 2.1 46.6 6.3 35.5-24 51.1-19.1 51.1-19.1 10.1 25.6 3.8 44.5 1.8 49.2 11.9 13 19.1 29.6 19.1 49.9 0 71.4-43.5 87.1-84.9 91.7 6.7 5.8 12.8 17.1 12.8 34.4 0 24.9 0 44.9 0 51 0 4.9 3 10.7 12.4 8.9 73.8-24.6 127-94.3 127-176.4C441.9 153.9 358.6 70.7 256 70.7z"
-                                />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://codepen.io/JustinHsu/" class="icon-4 codepen" title="CodePen" targer="_blank">
-                            <svg viewbox="0 0 512 512">
-                                <path d="M427 201.9c-0.6-4.2-2.9-8-6.4-10.3L264.2 87.3c-4.9-3.3-11.4-3.3-16.3 0L91.4 191.6c-4 2.7-6.5 7.4-6.5 12.2v104.3c0 4.8 2.5 9.6 6.5 12.2l156.4 104.3c4.9 3.3 11.4 3.3 16.3 0L420.6 320.4c4-2.6 6.6-7.4 6.6-12.2V203.9C427.1 203.2 427.1 202.6 427 201.9 427 201.7 427.1 202.6 427 201.9zM270.7 127.1l115.2 76.8 -51.5 34.4 -63.8-42.7V127.1zM241.3 127.1v68.6l-63.8 42.7 -51.5-34.4L241.3 127.1zM114.3 231.4l36.8 24.6 -36.8 24.6V231.4zM241.3 384.9L126.1 308.1l51.5-34.4 63.8 42.6V384.9zM256 290.8l-52-34.8 52-34.8 52 34.8L256 290.8zM270.7 384.9V316.3l63.8-42.6 51.5 34.4L270.7 384.9zM397.7 280.6l-36.8-24.6 36.8-24.6V280.6z"
-                                />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/howareu520" class="icon-17 facebook" title="Facebook">
-                            <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-                                viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
-                                <g>
-                                    <g>
-                                        <path d="M452,0H60C26.916,0,0,26.916,0,60v392c0,33.084,26.916,60,60,60h392c33.084,0,60-26.916,60-60V60
-                                    C512,26.916,485.084,0,452,0z M472,452c0,11.028-8.972,20-20,20H338V309h61.79L410,247h-72v-43c0-16.975,13.025-30,30-30h41v-62
-                                    h-41c-50.923,0-91.978,41.25-91.978,92.174V247H216v62h60.022v163H60c-11.028,0-20-8.972-20-20V60c0-11.028,8.972-20,20-20h392
-                                    c11.028,0,20,8.972,20,20V452z" />
-                                    </g>
-                                </g>
-                            </svg>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            <div class="box">
-                <h3 class="title">Skills</h3>
-                <div class="skills">
-                    <h4>Ai</h4>
-                    <ul>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>Python</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Transformers</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Qdrant (Vector Database)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Zephyr (LLM)</b>
-                        </li>
-                    </ul>
-                    <br>
-                    <h4>Backend</h4>
-                    <ul>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Golang 1.18+ (Gin, Go-Micro)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Node.js 16+ (Express, Koa)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>PHP 7.4 (Laravel 5-7)</b>
-                        </li>
-                        <!-- <li>
-                            <span class="fill three"></span>
-                            <b>Python 3.6</b>
-                        </li> -->
-                        <li>
-                            <span class="fill five"></span>
-                            <b>gRPC (Microservices)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Restful API</b>
-                        </li>
-                        <!-- <li>
-                            <span class="fill five"></span>
-                            <b>GraphQL (Go: graphql-go)</b>
-                        </li> -->
-                        <li>
-                            <span class="fill five"></span>
-                            <b>PostgreSQL 11+</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>MySQL 5.7+</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>SQL Server 2017</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>ORM (gorm, eloquent, typeorm)</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>MongoDB</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>ODM (Mongoose)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>GCP Firebase (Databases, Authentication)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Redis</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>Neo4j</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>MQTT (mosquitto)</b>
-                            <!-- (Go: gorilla/websocket) -->
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>WebSocket</b>
-                            <!-- (Go: gorilla/websocket) -->
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>RabbitMQ</b>
-                            <!-- (Go: streadway/amqp) -->
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Telegram Bot</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Crawler (Puppeteer.js)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Integration Test, Unit Test</b>
-                        </li>
-                    </ul>
-                    <br>
-                    <h4>DevOps</h4>
-                    <ul>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>AWS (VPC, EC2, RDS, S3, Lambda)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Azure (AKS, VMSS, Function, PostgreSQL, KeyVault, Blob)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>GCP (VPC, Compute, Function/Schedule, SQL/BigQuery/Spanner, Bigtable, Storage)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Terraform</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Linux (Ubuntu)</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>Ansible</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Kubernetes 1.13</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Helm Chart</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Docker</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>GitOps</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Gitlab CI</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>GitHub Action</b>
-                        </li>
-                        <li>
-                            <span class="fill three"></span>
-                            <b>Drone CICD 1.0</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Elastic Stack (ELK)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Prometheus + Grafana</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Nginx (Reverse Proxy, Load Balance)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>PM2, Supervisor</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>Kong (API Gateway)</b>
-                        </li>
-                    </ul>
-                    <br>
-                    <h4>Frontend</h4>
-                    <ul>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Javascript (es6+)</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>React.js</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Vue.js, Nuxt.js</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Flux (Redux, Vuex)</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>jQuery</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Bootstrap, Vuetify, Bulma</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>HTML5 (Pug)</b>
-                        </li>
-                        <li>
-                            <span class="fill three"></span>
-                            <b>CSS3 (Sass, Scss)</b>
-                        </li>
-                    </ul>
-                    <br>
-                    <h4>PM</h4>
-                    <ul>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Enjoy Entertainment 怡佳娛樂 - 第二屆華流之星 (2018/03-04)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Sanlih 三立華劇 - 尋找我的華劇情人 (2017/09-10)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Tzu Chi 慈濟大愛 - 療癒果實 (2016/09-12)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>Tsai Hsing Senior High School 再興中學 - 再興生活 (2016/05-08)</b>
-                        </li>
-                        <li>
-                            <span class="fill nine"></span>
-                            <b>SUPER MEDIA 超人氣娛樂 - 台灣達人秀 (2015/09-2016/04)</b>
-                        </li>
-                    </ul>
-                    <br>
-                    <h4>Tools</h4><ul>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>RPA (Power Automate)</b>
-                        </li>
-                        <li>
-                            <span class="fill five"></span>
-                            <b>Jira</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Git</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Postman</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>VSCode</b>
-                        </li>
-                        <li>
-                            <span class="fill seven"></span>
-                            <b>Sequel Ace, DBeaver</b>
-                        </li>
-                        <li>
-                            <span class="fill three"></span>
-                            <b>Robo 3T</b>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="word-box">
-            </div>
-            <div class="btn-box">
-                <button type="button" name="button" id="print-btn">Print My Resume</button>
-            </div>
-        </section>
-        <section class="detail">
-            <header class="">
-                <h1>Resume</h1>
-            </header>
-            <div class="sub-header">
-                <h4 id="type-js">
-                    <em class="text-js">Nothing is impossible to a willing heart.</em>
-                </h4>
-            </div>
-            <div class="box">
-                <h3 class="title">Next Target Position</h3>
-                <h3 style="font-weight:bold; color: grey; font-size: 18px;">
-                    Team Lead / Senior Programmer
-                </h3>
-                <h4 style="font-weight:bold;">
-                    <span class="department">Techniques of Direction:</span>
-                </h4>
-                <ul>
-                    <li>Javascript, Typescript</li>
-                    <li>Golang (side projects)</li>
-                    <ol>
-                        <li><a href="https://github.com/JustinHsu0320/go-simple_bank">Gin/Restful/GRPC/Github Action/AWS EKS/PostgreSQL</a></li>
-                        <li><a target="_blank" href="https://github.com/JustinHsu0320">10+ Side Projects in GitHub</a></li>
-                    </ol>
-                    <li>AWS / GCP</li>
-                    <li>Kubernetes, Docker</li>
-                    <li>CICD</li>
-                    <ol>
-                        <li>GitlabCI</li>
-                        <li>ArgoCD</li>
-                    </ol>
-                </ul>
-            </div>
-            <div class="box">
-                <h3 class="title">Experiences</h3>
-                <h4 style="font-weight:bold;">✽ 
-                    <a target="_blank" href="https://www.playsee.co/zh-TW">Playsee 宇泰華科技股份有限公司</a>
-                    <h3 style="font-weight:bold; color: grey; font-size: 18px;">
-                        【TL】Team Lead (overseeing a team of 8 professionals, including BE, FE, Ai, APP, SRE)
-                    </h3>
-                </h4>
-                <h4 style="font-weight:bold;">
-                    <span class="department"> Jul 2023 - Now</span>
-                    <span class="department">/* Under non-disclosure agreement, it's my pleasure to share open-sources tech in person, but without business logic. */</span>
-                </h4>
-                <ul>
-                    <li>AutoTest APPs System (without sensitive information)</li>
-                    <!-- <img width="450" src="images/infra.jpg" alt="Project Infra"> -->
-                    <ul>
-                        <li>Transformers</li>
-                        <li>YOLOv8</li>
-                        <li>Queue (made by Golang)</li>
-                        <li>XCUITest, ADB</li>
-                    </ul>
-                    <li>Stress Test System</li>
-                    <ul>
-                        <li>Locust</li>
-                        <li>Google Kubernetes Engine (GKE)</li>
-                    </ul>
-                    <li>Algorithm Test System</li>
-                    <ul>
-                        <li>Locust</li>
-                        <li>Google Kubernetes Engine (GKE)</li>
-                    </ul>
-                </ul>
-                <br>
-                <h4 style="font-weight:bold;">✽ 
-                    <a target="_blank" href="https://www.wistron.com/">Wistron 緯創資通股份有限公司</a>
-                    <h3 style="font-weight:bold; color: grey; font-size: 18px;">
-                        【TL】Tech Lead
-                    </h3>
-                </h4>
-                <h4 style="font-weight:bold;">
-                    <span class="department"> Jun 2021 - Jul 2023 (2yr 2mos)</span>
-                    <span class="department">/* Under non-disclosure agreement, it's my pleasure to share open-sources tech in person. */</span>
-                </h4>
-                <ul>
-                    <li>Global Material System (without sensitive information)</li>
-                    <!-- <img width="450" src="images/infra.jpg" alt="Project Infra"> -->
-                    <ul>
-                        <li>Full Stack: Express.js, React.js</li>
-                        <li>DB: PostgrSQL(Stored Procedure & SQL Functions), SQL Server, Redis</li>
-                        <li>Visualization: Power BI</li>
-                        <li>RPA: Power Automate</li>
-                    </ul>
-                    <li>DevOps</li>
-                    <ul>
-                        <li>Infra: Terraform</li>
-                        <li>Azure: AKS, WAF, Serverless Function, PostgreSQL, VMSS, Key Vault, Blob, etc.</li>
-                        <li>CICD: Gitlab CI, ArgoCD</li>
-                    </ul>
-                </ul>
-                <br>
-                <h4 style="font-weight:bold;">✽ 
-                    <a target="_blank" href="https://www.hiero7.com">HIERO7</a>
-                    <h3 style="font-weight:bold; color: grey; font-size: 18px;">
-                        【RD】Senior Programmer
-                    </h3>
-                </h4>
-                <h4 style="font-weight:bold;">
-                    <span class="department"> Aug 2018 - Jun 2021 (2yrs 11mos)</span>
-                    <span class="department">/* Under non-disclosure agreement, it's my pleasure to share open-sources tech in person. */</span>
-                </h4>
-                <ul>
-                    <li>25 Git Repositories of Maintainer</li>
-                    <li>Distributed system contains Kong and multiple modules in same VPC of VMs and its Docker Containers.</li>
-                    <li>CICD Implementer with Drone.</li>
-                    <!-- <li>尊重保密協定，除商業邏輯須保密外，Open Sources 技術歡迎面談</li> -->
-                </ul>
-                <br>
-                <h4 style="font-weight:bold;">✽ 
-                    <a target="_blank" href="https://www.settv.com.tw/#!/">Sanlih E-Television Inc. 三立電視股份有限公司</a>
-                    <h3 style="font-weight:bold; color: grey; font-size: 18px;">
-                        【RD】Programmer
-                    </h3>
-                </h4>
-                <h4 style="font-weight:bold;">
-                    <span class="department"> Jun 2017 - Jul 2018 (1y2m)</span>
-                    <span class="department">/* Under non-disclosure agreement, it's my pleasure to share open-sources tech in person. */</span>
-                </h4>
-                <ul>
-                    <li>
-                        <h5>Sanlih Online Activities: </h5>
-                        <h5>
-                            <a target="_blank" href="http://www.settv.com.tw/#!/">Sanlih Official Website</a>
-                        </h5>
-                        <span>Knowledge:
-                            <b>Laravel5.2, Angular1.2</b>
-                        </span>
-                        <br>
-                        <img width="450" src="images/sanlih_xs.png" alt="Sanlih Official Website">
-                    </li><br>
-                    <li>
-                        <h5>Sanlih Online Activities: </h5>
-                        <h5>
-                            <a target="_blank" href="http://event.setn.com/fun/2018fifa">2018 FIFA World Cup</a> , 
-                            <a target="_blank" href="http://event.setn.com/fun/Xmas2017">2017 Xmas</a>
-                        </h5>
-                        <span>Knowledge:
-                            <b>Phalcon, Angular1.6</b>
-                        </span>
-                        <br>
-                        <img width="450" src="images/mtv_event_xs.png" alt="三立新聞網 - 活動公版">
-                    </li><br>
-                    <li>
-                        <h5>
-                            <a target="_blank" href="http://www.mtv.com.tw/">MTV Official Website</a>
-                        </h5>
-                        <span>Knowledge:
-                            <b>PHP OOP</b>
-                        </span>
-                        <br>
-                        <img width="450" src="images/mtv_xs.png" alt="MTV Official Website">
-                    </li><br>
-                    <li>
-                        <h5>
-                            <a target="_blank" href="http://www.mtv.com.tw/event/2018/2018STC/index-template-justin.php">MTV Online Activities</a>
-                        </h5>
-                        <span>Knowledge:
-                            <b>Laravel5.4, Vue2.5</b>
-                        </span>
-                    </li><br>
-                    <li>
-                        <h5>MTV Official Website</h5>
-                        <h5>
-                            <a target="_blank" href="https://www.facebook.com/setdrama/posts/10155084603466270">"尋找我的華劇情人"</a> (Website offline after duration)
-                        </h5>
-                        <span>Knowledge:
-                            <b>Laravel5.4, Vue2.4</b>
-                        </span>
-                        <br>
-                        <img width="450" src="images/spoplover.jpg" alt="尋找我的華劇情人">
-                    </li><br>
-                    <li>
-                        <h5>Sanlih News Online Activities</h5>
-                        <span>
-                            Knowledge:
-                            <b>Firebase SDK, Vue2.5</b>
-                        </span>
-                        <br>
-                        <img width="750" src="images/points.png" alt="三立新聞APP - 集點活動 - 正式環境">
-                    </li>
-                </ul>
-                <br>
-                <h4>✽ 
-                    <a target="_blank" href="https://www.oort.com.tw">Oort Cloud Ltd.</a>
-                    <span>Full Stack Assistant & Project Manager | Jun 2014 - Jun 2017 (3 years)</span>
-                </h4>
-                <ul>
-                    <li>Video Website
-                        <a target="_blank" href="http://hope.daai.life/">Tzu Chi Culture and Communication Foundation - Web App</a> & Backend control panel
-                        <a target="_blank" href="https://play.google.com/store/apps/details?id=life.daai.healingfruit&hl=zh_TW">Google Play - Android</a>
-                        <b> as a Developer & PM</b>
-                    </li>
-                    <li>Marketing Website
-                        <a target="_blank" href="http://www.arofly.com.tw/arofly/public/index">AROFLY</a>
-                    </li>
-                    <li>Taipei Private Tsai Hsing Senior High School - Web App & Backend control panel
-                        <a target="_blank" href="https://itunes.apple.com/tw/app/%E5%86%8D%E8%88%88%E7%94%9F%E6%B4%BBapp/id1057268350?mt=8">iOS</a>
-                        <a target="_blank" href="https://androidappsapk.co/detail-%E5%86%8D%E8%88%88%E7%94%9F%E6%B4%BBapp/">Android</a>
-                        <b> as a Developer & PM</b>
-                    </li>
-                    <li>Forum Website
-                        <a target="_blank" href="http://www.ggyyggy.com/funbook19/v_index.php">funbook19</a>
-                        <b> MySQL Join</b>
-                        <br>
-                        <img width="750" src="images/funbook_sql.png" alt="">
-                    </li>
-                    <li>FinTech: ECPAY▼ , ALLPAY , PEPAY
-                        <br>
-                        <img width="500" src="images/ecpay.png" alt="">
-                    </li>
-                </ul>
-            </div>
-            <div class="box">
-                <h3 class="title">Education</h3>
-                <h4>Bachelor’s Degree</h4>
-                <h4>College of commerce, Major in Accounting, TungHai University (Sep 2008 - Jun 2012)</h4>
-            </div>
-            <div class="box">
-                <h3 class="title">Certification</h3>
-                <h4>AWS
-                    <span>(Nov 21 2017)</span>
-                </h4>
-                <img width="500" src="images/AWS_training.jpg" alt="">
-            </div>
-            <!-- <div class="box">
-            <h3 class="title">Get in Touch</h3>
-            </div> -->
-        </section>
-        <footer>
-        </footer>
-    </div>
-    <!-- partial -->
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js'></script>
-    <script src="./script.js"></script>
-</body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div style="background-color: #F3F1EC; background-image: linear-gradient(rgba(47,91,211,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(47,91,211,0.07) 1px, transparent 1px); background-size: 24px 24px; color: #16202E; font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; font-size: 16px; line-height: 1.8">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px) 64px; display: flex; flex-direction: column; gap: 40px">
 
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; border-bottom: 1.5px solid #16202E">
+<a href="#top" style="display: flex; align-items: center; min-height: 44px; gap: 12px; color: #16202E; text-decoration: none">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; border: 1.5px solid #16202E; padding: 2px 8px">JH</span>
+<span style="font-family: 'Noto Sans TC', sans-serif; font-size: 20px; font-weight: 900; letter-spacing: 0.02em">許順筌 Justin Hsu</span>
+</a>
+<nav aria-label="主選單" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">
+<a href="#roles" style="color: #16202E; text-decoration: none; padding: 10px 0">能力</a>
+<a href="#work" style="color: #16202E; text-decoration: none; padding: 10px 0">作品</a>
+<a href="#career" style="color: #16202E; text-decoration: none; padding: 10px 0">經歷</a>
+<a href="#engage" style="color: #16202E; text-decoration: none; padding: 10px 0">合作</a>
+<a href="#contact" style="color: #16202E; text-decoration: none; padding: 10px 0">聯絡</a>
+<a href="#en" style="color: #2F5BD3; text-decoration: none; padding: 10px 0">EN</a>
+</nav>
+</header>
+<main id="main" style="display: contents">
+
+<section id="top" style="border: 1.5px solid #16202E; background: rgba(251,250,247,0.72); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr))">
+<div style="padding: clamp(24px, 4vw, 56px); display: flex; flex-direction: column; gap: 24px; border-right: 1.5px solid #16202E">
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 01 / 07　總圖 GENERAL ARRANGEMENT</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px; font-weight: 500; color: #2F5BD3">
+<span>解決方案架構師</span><span aria-hidden="true">/</span><span>Solution Architect</span>
+</div>
+<h1 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: clamp(38px, 4.8vw, 66px); line-height: 1.18; letter-spacing: -0.02em; font-feature-settings: 'palt' 1; text-wrap: balance"><span style="display: block">從提案白板</span><span style="display: block">到正式上線，</span><span style="display: block">一個人就是</span><span style="display: block">一支產品團隊。</span></h1>
+<div style="display: flex; align-items: center; gap: 12px; color: #B8402A; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-left: 1.5px solid #B8402A"></span>
+<span aria-hidden="true" style="flex: 1; border-top: 1.5px solid #B8402A"></span>
+<span>12 年　2014 至今</span>
+<span aria-hidden="true" style="flex: 1; border-top: 1.5px solid #B8402A"></span>
+<span aria-hidden="true" style="width: 10px; height: 10px; border-right: 1.5px solid #B8402A"></span>
+</div>
+<p style="margin: 0; font-size: 18px; color: #2B3545; max-width: 36em">橫跨售前、系統架構、前後端、UI/UX、雲端與地端維運。以 AI 原生的交付方式，讓一個想法在幾週內變成跑在正式環境的系統。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #16202E; color: #F3F1EC; text-decoration: none; font-weight: 700">聊聊合作</a>
+<a href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #16202E; color: #16202E; text-decoration: none; font-weight: 700">看施工實例</a>
+</div>
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">歡迎技術交流與合作　·　台北／可遠端</div>
+</div>
+<div style="padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.1em; color: #4A5566"><span>系統脈絡圖 SYSTEM CONTEXT</span><span>比例 1 : 1</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(72px, 0.6fr) minmax(0, 1fr); gap: 20px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">01 商務</div>
+<div style="font-size: 14px; line-height: 1.6">售前顧問<br>行銷與內容</div>
+<span aria-hidden="true" style="position: absolute; right: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+</div>
+<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">02 設計</div>
+<div style="font-size: 14px; line-height: 1.6">解決方案架構<br>UI/UX</div>
+<span aria-hidden="true" style="position: absolute; right: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+</div>
+</div>
+<div style="border: 2px solid #16202E; background: #16202E; color: #F3F1EC; padding: 18px 6px; text-align: center; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Noto Sans TC', sans-serif; font-size: 18px; font-weight: 900; letter-spacing: 0.02em; white-space: nowrap">許順筌</span>
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.06em; color: #C9D3E6">一人產品團隊</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">03 建造</div>
+<div style="font-size: 14px; line-height: 1.6">後端・前端<br>AI 原生交付</div>
+<span aria-hidden="true" style="position: absolute; left: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+</div>
+<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">04 營運</div>
+<div style="font-size: 14px; line-height: 1.6">雲端・地端 HA<br>專案管理・資訊部</div>
+<span aria-hidden="true" style="position: absolute; left: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+</div>
+</div>
+</div>
+<div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 12px">4 組・11 頂帽子・每一頂都附證據</div>
+</div>
+</section>
+
+<section aria-label="關鍵數字" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<div style="padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 02 / 07　尺寸標註 DIMENSIONS　·　只列有量測紀錄的數字</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr))">
+<div style="padding: 24px 20px; border-right: 1px solid rgba(22,32,46,0.2); border-bottom: 1px solid rgba(22,32,46,0.2); display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">D-01</span>
+<span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: clamp(36px, 3.4vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -0.01em">6 週</span>
+<span style="font-size: 14px">連鎖門市平台從零到 v1.0，532 次提交</span>
+</div>
+<div style="padding: 24px 20px; border-right: 1px solid rgba(22,32,46,0.2); border-bottom: 1px solid rgba(22,32,46,0.2); display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">D-02</span>
+<span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: clamp(36px, 3.4vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -0.01em">23.6 ms</span>
+<span style="font-size: 14px">郵件中台 p95 回應時間（k6 壓測）</span>
+</div>
+<div style="padding: 24px 20px; border-right: 1px solid rgba(22,32,46,0.2); border-bottom: 1px solid rgba(22,32,46,0.2); display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">D-03</span>
+<span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: clamp(36px, 3.4vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -0.01em">149,275</span>
+<span style="font-size: 14px">客服系統正式站真實請求，p50 12.7 ms</span>
+</div>
+<div style="padding: 24px 20px; border-right: 1px solid rgba(22,32,46,0.2); border-bottom: 1px solid rgba(22,32,46,0.2); display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">D-04</span>
+<span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: clamp(36px, 3.4vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -0.01em">RPO 0</span>
+<span style="font-size: 14px">地端 PostgreSQL 同步複寫高可用</span>
+</div>
+<div style="padding: 24px 20px; border-bottom: 1px solid rgba(22,32,46,0.2); display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">D-05</span>
+<span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: clamp(36px, 3.4vw, 48px); font-weight: 600; line-height: 1; letter-spacing: -0.01em">259</span>
+<span style="font-size: 14px">92 個審查 agent 在一份架構書找出的問題</span>
+</div>
+</div>
+</section>
+
+<section id="roles" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<div style="padding: 12px 20px; border-bottom: 1.5px solid #16202E; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566"><span>SHEET 03 / 07　零件表 BILL OF ROLES</span><span>11 項</span></div>
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 0">
+<h2 style="margin: 0 0 24px; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: clamp(28px, 3vw, 40px); line-height: 1.3">一支產品團隊需要的角色，我都親手做過。</h2>
+<div class="thead" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566; letter-spacing: 0.08em">
+<span style="flex: 0 0 56px">編號</span><span style="flex: 0 0 150px">角色</span><span style="flex: 1 1 280px">規格</span><span style="flex: 1 1 280px">證據</span>
+</div>
+<div style="padding: 14px 0 6px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3">01 商務</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-01</span><span style="flex: 0 0 150px; font-weight: 700">售前顧問</span><span style="flex: 1 1 280px">一次需求會議，就能端出可以點的原型。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">國際連鎖咖啡品牌提案：一次會議做出 200 張表的可操作 Mockup</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-02</span><span style="flex: 0 0 150px; font-weight: 700">行銷與內容</span><span style="flex: 1 1 280px">白皮書、導入大會、宣傳影片都自己來。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">5.2 萬字產品白皮書、全公司導入大會、HyperFrames 與 Remotion 宣傳片</span></div>
+<div style="padding: 14px 0 6px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3">02 設計</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-03</span><span style="flex: 0 0 150px; font-weight: 700">解決方案架構</span><span style="flex: 1 1 280px">把業務問題拆成能估價、能交付、能維運的系統。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">800+ 門市連鎖餐飲次世代平台架構書，29.6 萬字</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-04</span><span style="flex: 0 0 150px; font-weight: 700">UI/UX</span><span style="flex: 1 1 280px">自己設計，自己實作，HTML 原型直接能用。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">郵件中台管理後台、客服系統 30+ 畫面、12 輪 UI 審查</span></div>
+<div style="padding: 14px 0 6px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3">03 建造</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-05</span><span style="flex: 0 0 150px; font-weight: 700">後端</span><span style="flex: 1 1 280px">Go 為主，資料層以 PostgreSQL 為重心。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">Gin、ScyllaDB、KeyDB、RabbitMQ；郵件中台 200 人同時湧入零失敗</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-06</span><span style="flex: 0 0 150px; font-weight: 700">前端</span><span style="flex: 1 1 280px">Vue 3 與 TypeScript 是主力，也做得了 3D。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">React Three Fiber 數位孿生、WebGPU 3D 城市首屏 796 ms</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-07</span><span style="flex: 0 0 150px; font-weight: 700">AI 原生交付</span><span style="flex: 1 1 280px">把 AI agent 當成團隊的延伸，也教會別人。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">自寫 Claude Code skills、MCP 兩段式寫入、私有化 RAG、60+ 位同仁 AI 培訓</span></div>
+<div style="padding: 14px 0 6px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3">04 營運</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-08</span><span style="flex: 0 0 150px; font-weight: 700">雲端</span><span style="flex: 1 1 280px">AWS、GCP、Azure 都有正式專案，用 IaC 管理。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">AWS EKS 與 RDS 平台、GCP GKE 與 Spanner、Azure AKS 與遷移</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-09</span><span style="flex: 0 0 150px; font-weight: 700">地端高可用</span><span style="flex: 1 1 280px">Ansible 管一切，機器掛一台服務不停。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">24 個 Ansible roles、Patroni、keepalived VIP、內部 CA</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-10</span><span style="flex: 0 0 150px; font-weight: 700">技術專案管理</span><span style="flex: 1 1 280px">估得準、拆得細、交得早。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">WBS 最大 1,880 人天、帶過 13 人跨職能團隊、技術面試官</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0"><span style="flex: 0 0 56px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">R-11</span><span style="flex: 0 0 150px; font-weight: 700">一人資訊部</span><span style="flex: 1 1 280px">郵件、帳號與 MFA、網路、備份、巡檢，建好也教會人。</span><span style="flex: 1 1 280px; color: #4A5566; font-size: 15px">全公司郵件中台、Entra ID MFA 規劃、每日巡檢 agent</span></div>
+</div>
+</section>
+
+<section id="work" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<h2 style="margin: 0; font-weight: 400; line-height: inherit; padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 04 / 07　施工實例 CASE STUDIES　·　客戶名稱已去識別化</h2>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">CASE A-01</span>
+<h3 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">連鎖門市資產營運平台：6 週從零到 v1.0</h3>
+<p style="margin: 0; color: #2B3545">門市報修、客服派工、廠商維修、總部監看，一套平台串起四種角色。AWS 全部以 OpenTofu 管理，並用 MCP 讓 AI agent 安全地讀寫營運資料。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">售前</span><span style="border: 1px solid #16202E; padding: 2px 8px">架構</span><span style="border: 1px solid #16202E; padding: 2px 8px">前後端</span><span style="border: 1px solid #16202E; padding: 2px 8px">AWS</span><span style="border: 1px solid #16202E; padding: 2px 8px">AI agent</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">578</span><span style="font-size: 13px; color: #4A5566">支 API</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">4</span><span style="font-size: 13px; color: #4A5566">個前端</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">20×</span><span style="font-size: 13px; color: #4A5566">以上 門市搜尋加速</span></div>
+</div>
+</div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-01　請求路徑</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">使用者</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">WAF・CloudFront</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">ALB</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">Envoy Gateway</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">Go API（EKS）</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">RDS PostgreSQL 18</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">SQS 背景工作</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">Valkey 快取</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">GuardDuty 掃毒</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">MCP agent runtime</span>
+</div>
+<span style="font-size: 13px; color: #4A5566">註：示意圖已去除主機名、網段與帳號資訊。</span>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">CASE A-02</span>
+<h3 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">超商集團客服立案系統：一人兼六角上線</h3>
+<p style="margin: 0; color: #2B3545">取代十年老系統：案件流轉、門市主檔、郵件同步、品保系統對接、電話系統查詢。架構、UI/UX、前後端、QA 與初期 PM 一人包辦，正式站穩定運作。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">架構</span><span style="border: 1px solid #16202E; padding: 2px 8px">UI/UX</span><span style="border: 1px solid #16202E; padding: 2px 8px">前後端</span><span style="border: 1px solid #16202E; padding: 2px 8px">QA</span><span style="border: 1px solid #16202E; padding: 2px 8px">PM</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">648</span><span style="font-size: 13px; color: #4A5566">次提交，約 97% 本人</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">12.7 ms</span><span style="font-size: 13px; color: #4A5566">正式站 p50</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">5×</span><span style="font-size: 13px; color: #4A5566">連線池瓶頸改善</span></div>
+</div>
+</div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-02　系統邊界</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">門市・客服人員</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">客服立案系統</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">案件流轉與派工</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">門市主檔</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">郵件同步</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">品保系統對接</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">電話系統查詢</span>
+</div>
+<span style="font-size: 13px; color: #4A5566">註：取代使用十年的舊系統；示意圖已去除主機名與帳號資訊。</span>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">CASE A-03</span>
+<h3 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">全公司郵件中台：從專案工具變成基礎設施</h3>
+<p style="margin: 0; color: #2B3545">依寄件網域自動走 Microsoft Graph 或 SendGrid，RabbitMQ 非同步重試。自己設計管理後台，再站上全公司導入大會，讓各部門 2 小時內接上。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">後端</span><span style="border: 1px solid #16202E; padding: 2px 8px">UI/UX</span><span style="border: 1px solid #16202E; padding: 2px 8px">一人資訊部</span><span style="border: 1px solid #16202E; padding: 2px 8px">行銷</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">23.6 ms</span><span style="font-size: 13px; color: #4A5566">p95 回應時間</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">0</span><span style="font-size: 13px; color: #4A5566">次失敗／8,736 次請求</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">200</span><span style="font-size: 13px; color: #4A5566">位虛擬使用者尖峰</span></div>
+</div>
+</div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-03　雙路由</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">各業務系統</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">API／SMTP 收件</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">RabbitMQ</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">Go Worker</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">公司網域 → Microsoft Graph</span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">外部網域 → SendGrid</span>
+</div>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">CASE A-04</span>
+<h3 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">智能客服 Agent Runtime：AI 能查能辦，個資不出門</h3>
+<p style="margin: 0; color: #2B3545">用 OpenAI Agents SDK 寫的代理執行層，接上客服工作台與嵌入式對話元件。每一輪向平台換一張 MCP 權杖，工具只拿得到被授權的欄位；送進模型前先把個資換成代號，回答時再還原，漏網的由出口檢查擋下。登出或權限撤銷，進行中的對話立刻停止。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">AI agent</span><span style="border: 1px solid #16202E; padding: 2px 8px">MCP</span><span style="border: 1px solid #16202E; padding: 2px 8px">資安</span><span style="border: 1px solid #16202E; padding: 2px 8px">Python</span><span style="border: 1px solid #16202E; padding: 2px 8px">EKS</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">8 天</span><span style="font-size: 13px; color: #4A5566">29 次提交完成</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">77</span><span style="font-size: 13px; color: #4A5566">個自動測試</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">2 道</span><span style="font-size: 13px; color: #4A5566">個資防線</span></div>
+</div>
+<span style="font-size: 13px; color: #4A5566">同系列：地端私有化 RAG 客服，首字 2.9 秒、語音首聲 4.1 秒。</span>
+</div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-04　一輪對話的路徑</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">客服工作台／對話元件</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">Agent Runtime</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px dashed #B8402A; padding: 10px 12px; color: #B8402A">出口檢查：個資換代號</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">LLM 閘道</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
+<span style="border: 1.5px solid #16202E; padding: 10px 12px">Bedrock／OpenAI</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">MCP 權杖一輪一張</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">欄位分級過濾</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">代號表 AES-256-GCM</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">撤銷即停</span>
+<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">每人配額</span>
+</div>
+<span style="font-size: 13px; color: #4A5566">註：模型只看得到代號，例如 ⟦P:NAME:1⟧，看不到真實姓名與電話。</span>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">CASE A-05</span>
+<h3 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">「生活的每一刻」紙雕互動世界：把服務做成一場遊戲</h3>
+<p style="margin: 0; color: #2B3545">替公司打造的品牌互動網站。three.js 做出會立起來的紙雕小鎮：任務模式 4 章，在每個總部從 3 個服務裡選對解法、收集卡片；同一套場景也輸出 75 秒導覽影片。整包程式與資料加密，登入才解得開，直接下載也讀不到內容。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">行銷</span><span style="border: 1px solid #16202E; padding: 2px 8px">3D 前端</span><span style="border: 1px solid #16202E; padding: 2px 8px">遊戲設計</span><span style="border: 1px solid #16202E; padding: 2px 8px">資安</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">4</span><span style="font-size: 13px; color: #4A5566">章任務</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">11</span><span style="font-size: 13px; color: #4A5566">張總部卡</span></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">75 秒</span><span style="font-size: 13px; color: #4A5566">導覽影片</span></div>
+</div>
+<a href="https://nec-ptc-life.vercel.app/" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px; color: #2F5BD3">nec-ptc-life.vercel.app　需登入</a>
+</div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-05　紙雕小鎮</span>
+<img src="assets/ptc-life.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="紙雕互動世界：PTC 統智科技總部與街道上的紙雕角色" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1.5px solid #16202E; display: block">
+</div>
+</article>
+
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">LAB　實驗作品</span><span style="font-size: 13px; color: #4A5566">動態畫面皆為本機即時錄製，資料為模擬或公開資料</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<video data-auto controls muted loop playsinline preload="none" width="1280" height="720" poster="assets/hospital-zoom.jpg" aria-label="醫院營運數位孿生：從院區總覽點進醫療大樓，再 zoom in 到 7F 病房，看到人員與推床移動" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1.5px solid #16202E; display: block; background: #16202E"><source src="assets/hospital-zoom.mp4" type="video/mp4"></video>
+<figcaption style="font-size: 14px; line-height: 1.7"><b>醫院營運數位孿生</b>　從院區 zoom in 到樓層，看得到人員、推床與呼叫鈴的即時流動。React Three Fiber、Fastify、MQTT；23 條驗收標準、21 支 E2E 測試。</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<video data-auto controls muted loop playsinline preload="none" width="1280" height="720" poster="assets/xinyi-fly.jpg" aria-label="信義區 3D 城市飛行模式：掠過台北 101、國際貿易大樓、信義商圈，最後靠近陶朱隱園" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1.5px solid #16202E; display: block; background: #16202E"><source src="assets/xinyi-fly.mp4" type="video/mp4"></video>
+<figcaption style="font-size: 14px; line-height: 1.7"><b>信義區 WebGPU 3D 城市</b>　飛行模式掠過台北 101、國貿大樓、信義商圈，一路飛到陶朱隱園。three.js、3D Tiles、Blender 管線；首屏 796 ms。</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section aria-label="交付流程" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<div style="padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 05 / 07　施工流程 HOW I WORK</div>
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.3">為什麼一個人可以這麼快：AI agent 是團隊的延伸，人負責判斷。</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
+<div style="border: 1.5px solid #16202E; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">01</span><b>需求訪談</b><span style="font-size: 13px; color: #4A5566">找出真正要解的問題</span></div>
+<div style="border: 1.5px solid #16202E; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">02</span><b>可點原型</b><span style="font-size: 13px; color: #4A5566">HTML 原型當天給看</span></div>
+<div style="border: 1.5px solid #16202E; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">03</span><b>架構與 WBS</b><span style="font-size: 13px; color: #4A5566">能估價、能排程</span></div>
+<div style="border: 1.5px solid #2F5BD3; background: rgba(47,91,211,0.07); padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">04</span><b>多 agent 審查</b><span style="font-size: 13px; color: #4A5566">上線前先找出缺陷</span></div>
+<div style="border: 1.5px solid #16202E; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">05</span><b>實作與測試</b><span style="font-size: 13px; color: #4A5566">Go、Vue、k6、E2E</span></div>
+<div style="border: 1.5px solid #16202E; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">06</span><b>上線</b><span style="font-size: 13px; color: #4A5566">IaC、零停機切換</span></div>
+<div style="border: 1.5px solid #2F5BD3; background: rgba(47,91,211,0.07); padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">07</span><b>巡檢 agent</b><span style="font-size: 13px; color: #4A5566">每天自動健康檢查</span></div>
+</div>
+</div>
+</section>
+
+<section id="career" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<h2 style="margin: 0; font-weight: 400; line-height: inherit; padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 06 / 07　修訂紀錄 REVISIONS</h2>
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column">
+<div class="thead" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566; letter-spacing: 0.08em"><span style="flex: 0 0 48px">版次</span><span style="flex: 0 0 170px">期間</span><span style="flex: 0 0 240px">單位與職務</span><span style="flex: 1 1 300px">內容</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R7</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2024.09 至今</span><span style="flex: 0 0 240px"><b>NEC-PTC 統智科技</b><br>解決方案架構師</span><span style="flex: 1 1 300px; color: #2B3545">售前、架構、前後端、雲端與地端；主導大型連鎖零售與餐飲客戶的客服、資產營運與 AI 平台。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R6</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2024.06 至 2024.08</span><span style="flex: 0 0 240px"><b>KKday</b><br>Engineering Manager（短期任務）</span><span style="flex: 1 1 300px; color: #2B3545">18 個微服務 repo 架構健檢、SRE 事件根因分析與修復協調。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R5</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2023.07 至 2024.04</span><span style="flex: 0 0 240px"><b>Playsee</b><br>Engineering Manager</span><span style="flex: 1 1 300px; color: #2B3545">帶領 8 位後端、前端、AI、SRE；GCP GKE、Spanner、BigQuery；自動化測試與壓測系統。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R4</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2021.06 至 2023.07</span><span style="flex: 0 0 240px"><b>緯創資通</b><br>Tech Lead</span><span style="flex: 1 1 300px; color: #2B3545">帶領 6 人；全球物料管理系統，Azure AKS、Terraform、GitLab CI、ArgoCD。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R3</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2018.08 至 2021.06</span><span style="flex: 0 0 240px"><b>HIERO7</b><br>資深工程師</span><span style="flex: 1 1 300px; color: #2B3545">維護 25 個 repo；Kong API Gateway 分散式架構、Drone CI/CD。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R2</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2017.06 至 2018.07</span><span style="flex: 0 0 240px"><b>三立電視</b><br>工程師</span><span style="flex: 1 1 300px; color: #2B3545">官網與大型線上活動，Laravel、Vue、Firebase。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #B8402A">R1</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2014.06 至 2017.06</span><span style="flex: 0 0 240px"><b>歐特雲</b><br>全端工程師與專案經理</span><span style="flex: 1 1 300px; color: #2B3545">影音網站、學校 App、金流串接；從售前到交付一手包辦。</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0"><span style="flex: 0 0 48px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-weight: 700; color: #4A5566">R0</span><span style="flex: 0 0 170px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 14px">2008 至 2012</span><span style="flex: 0 0 240px"><b>東海大學</b><br>會計學系</span><span style="flex: 1 1 300px; color: #2B3545">看得懂成本與毛利的架構師。</span></div>
+</div>
+</section>
+
+<section id="engage" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<h2 style="margin: 0; font-weight: 400; line-height: inherit; padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">SHEET 07 / 07　合作規格 ENGAGEMENT</h2>
+<div style="padding: clamp(20px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-01</span><b style="font-size: 18px">長期加入團隊</b><span style="font-size: 14px; color: #2B3545">SA、TPM 或技術主管。從售前到維運都能扛的架構負責人。</span></div>
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-02</span><b style="font-size: 18px">架構顧問</b><span style="font-size: 14px; color: #2B3545">每週固定時數：架構審查、技術選型、規格書、Code Review。</span></div>
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-03</span><b style="font-size: 18px">MVP 專案</b><span style="font-size: 14px; color: #2B3545">4 到 8 週交付可上線的產品，附架構文件與交接。</span></div>
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-04</span><b style="font-size: 18px">上雲與地端高可用</b><span style="font-size: 14px; color: #2B3545">評估報告、IaC、操作手冊與教育訓練。</span></div>
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-05</span><b style="font-size: 18px">企業 AI 導入</b><span style="font-size: 14px; color: #2B3545">agent 工作流設計、skills 與規範、團隊內訓。</span></div>
+<div style="border: 1.5px solid #16202E; padding: 20px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #2F5BD3">E-06</span><b style="font-size: 18px">一人資訊部</b><span style="font-size: 14px; color: #2B3545">沒有 IT 部門的中小企業：郵件、帳號與 MFA、網路、備份、監控。</span></div>
+</div>
+</section>
+
+<section id="en" lang="en" style="border: 1.5px solid #16202E; background: #FBFAF7">
+<div style="padding: 12px 20px; border-bottom: 1.5px solid #16202E; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.12em; color: #4A5566">APPENDIX　ENGLISH SUMMARY</div>
+<div style="padding: clamp(20px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px 48px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.25">From the first whiteboard to production, as a one-person product team.</h2>
+<p style="margin: 0; color: #2B3545">Solution architect in Taipei with 12 years across pre-sales, architecture, backend, frontend, UI/UX, cloud and on-prem operations. I work with AI agents as an extension of the team, so an idea becomes a production system in weeks. Open to full-time and part-time work, remote friendly.</p>
+<p style="margin: 0; font-size: 14px; color: #4A5566">Client names are withheld. Every number on this page comes from a measurement record.</p>
+<a href="mailto:howareu520@gmail.com" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #16202E; color: #F3F1EC; text-decoration: none; font-weight: 700">Email me</a>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1.5px solid #16202E">
+<li style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A; padding-top: 4px">A-01</span><span><b>Store asset platform for a retail chain</b>: zero to v1.0 in 6 weeks, 578 APIs, AWS managed with OpenTofu.</span></li>
+<li style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A; padding-top: 4px">A-02</span><span><b>Customer-service case system</b> for a convenience-store group: replaced a ten-year-old system as architect, designer, developer, QA and PM; p50 12.7 ms in production.</span></li>
+<li style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A; padding-top: 4px">A-03</span><span><b>Company-wide mail platform</b>: p95 23.6 ms and zero failures across 8,736 requests in k6 load tests.</span></li>
+<li style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A; padding-top: 4px">A-04</span><span><b>Customer-service agent runtime</b>: personal data is swapped for tokens before every model call; 77 automated tests.</span></li>
+<li style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(22,32,46,0.18)"><span style="flex: 0 0 44px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A; padding-top: 4px">A-05</span><span><b>Papercraft brand world</b>: an interactive three.js game for company marketing, with a 75-second guided film.</span></li>
+<li style="padding: 12px 0; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">Go · PostgreSQL · Vue 3 · TypeScript · three.js · AWS · GCP · Azure · Kubernetes · Ansible</li>
+</ul>
+</div>
+</section>
+
+</main>
+
+<footer id="contact" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); border: 1.5px solid #16202E; background: #16202E; color: #F3F1EC">
+<div style="padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.3">一起把好點子，快速又穩定地做出來。</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:howareu520@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #F3F1EC; color: #16202E; text-decoration: none; font-weight: 700">寄信給我</a>
+<a href="https://github.com/JustinHsu0320" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #F3F1EC; color: #F3F1EC; text-decoration: none; font-weight: 700">GitHub</a>
+</div>
+</div>
+<div class="tblock" style="border-left: 1.5px solid #F3F1EC; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
+<div style="padding: 14px 20px; border-bottom: 1px solid rgba(243,241,236,0.35); border-right: 1px solid rgba(243,241,236,0.35)"><span style="color: #AEB8C8">圖名</span><br>許順筌 履歷</div>
+<div style="padding: 14px 20px; border-bottom: 1px solid rgba(243,241,236,0.35)"><span style="color: #AEB8C8">圖號</span><br>JH-2026-12</div>
+<div style="padding: 14px 20px; border-bottom: 1px solid rgba(243,241,236,0.35); border-right: 1px solid rgba(243,241,236,0.35)"><span style="color: #AEB8C8">繪製</span><br>許順筌</div>
+<div style="padding: 14px 20px; border-bottom: 1px solid rgba(243,241,236,0.35)"><span style="color: #AEB8C8">版次</span><br>2026.12</div>
+<div style="padding: 14px 20px; border-right: 1px solid rgba(243,241,236,0.35)"><span style="color: #AEB8C8">信箱</span><br>howareu520@gmail.com</div>
+<div style="padding: 14px 20px"><span style="color: #AEB8C8">備註</span><br>客戶名稱已去識別化</div>
+</div>
+</footer>
+
+</div>
+</div>
+
+<script>
+(function () {
+  var vids = [].slice.call(document.querySelectorAll('video[data-auto]'));
+  if (!vids.length) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return; // keep controls, no autoplay
+  vids.forEach(function (v) { v.controls = false; v.muted = true; });
+  function play(v) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+  if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) play(e.target); else e.target.pause(); });
+  }, { threshold: 0.25 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
+</script>
+</body>
 </html>
