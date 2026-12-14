@@ -231,23 +231,23 @@ html{scroll-behavior:smooth}
 </div>
 </article>
 
-<article aria-labelledby="intro-site" style="border-bottom: 1.5px solid #16202E; padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">INTRO SITE　A-01 介紹網站</span><span style="font-size: 13px; color: #4A5566">公開網址，免登入；門市與人物皆為虛構示範</span></div>
+<article aria-labelledby="intro-site" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); border-bottom: 1.5px solid #16202E">
+<div style="padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #B8402A">INTRO SITE　A-01 介紹網站</span>
 <h3 id="intro-site" style="margin: 0; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35">Nano Banana 3 畫場景，做成 2.5D 產品介紹網站</h3>
-<p style="margin: 0; color: #2B3545; max-width: 60em">跟著一台當機的 POS，從早上 07:15 走到傍晚 17:15：店長掃碼報修、客服派工、工程師到店計時、店長簽名結案，最後回到總部看營運。Nano Banana 3 生成的場景圖拆成 5 層景深，滑鼠一動、鏡頭一推，各層就錯位成 2.5D；手機與後台畫面用 HTML 重建 AOP 的四個入口，字清楚，也點得動。</p>
+<p style="margin: 0; color: #2B3545">跟著一台當機的 POS，從早上 07:15 走到傍晚 17:15：店長掃碼報修、客服派工、工程師到店計時、店長簽名結案，最後回到總部看營運。Nano Banana 3 生成的場景圖拆成 5 層景深，滑鼠一動、鏡頭一推，各層就錯位成 2.5D；手機與後台畫面用 HTML 重建 AOP 的四個入口，字清楚，也點得動。</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px"><span style="border: 1px solid #16202E; padding: 2px 8px">行銷</span><span style="border: 1px solid #16202E; padding: 2px 8px">UI/UX</span><span style="border: 1px solid #16202E; padding: 2px 8px">前端</span><span style="border: 1px solid #16202E; padding: 2px 8px">AI 生圖</span><span style="border: 1px solid #16202E; padding: 2px 8px">Vue 3</span></div>
-<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 32px; margin-top: 8px">
-<a href="https://aop-intro.vercel.app/" target="_blank" rel="noopener" style="flex: 3 1 520px; min-width: 0; display: block"><img src="assets/aop-intro-site.jpg" decoding="async" alt="打開 AOP 介紹網站。畫面是 07:30 第一章：動畫風格的早餐店裡，店長拿著手機站在當機的 POS 前，右邊的手機顯示 AOP 門市入口，可以掃碼報修。" width="1440" height="900" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border: 1.5px solid #16202E; display: block; background: #16202E"></a>
-<div style="flex: 2 1 260px; display: flex; flex-direction: column; gap: 16px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 16px">
 <div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">6 章</span><span style="font-size: 13px; color: #4A5566">一天的報修旅程</span></div>
 <div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">5 層</span><span style="font-size: 13px; color: #4A5566">景深，跟著滑鼠錯位</span></div>
 <div style="display: flex; flex-direction: column"><span style="font-family: 'Barlow Semi Condensed', 'Noto Sans TC', sans-serif; font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 600; line-height: 1.1">4 個</span><span style="font-size: 13px; color: #4A5566">AOP 入口畫面</span></div>
 </div>
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">截圖：07:30 第一章，店長用手機掃 POS 上的 QR 標籤報修</span>
-<a href="https://aop-intro.vercel.app/" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px; background: #16202E; color: #F3F1EC; font-weight: 700; text-decoration: none">打開介紹網站<span aria-hidden="true">↗</span></a>
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">aop-intro.vercel.app</span>
 </div>
+<div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">截圖 A-01　07:30 第一章・店長掃碼報修</span>
+<a href="https://aop-intro.vercel.app/" target="_blank" rel="noopener" style="display: block"><img src="assets/aop-intro-site.jpg" decoding="async" alt="打開 AOP 介紹網站。畫面是 07:30 第一章：動畫風格的早餐店裡，店長拿著手機站在當機的 POS 前，右邊的手機顯示 AOP 門市入口，可以掃碼報修。" width="1440" height="900" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border: 1.5px solid #16202E; display: block; background: #16202E"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><a href="https://aop-intro.vercel.app/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px; background: #16202E; color: #F3F1EC; font-weight: 700; text-decoration: none">打開介紹網站<span aria-hidden="true">↗</span></a><span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">aop-intro.vercel.app</span></div>
+<span style="font-size: 13px; color: #4A5566">註：公開網址，免登入；門市與人物皆為虛構示範。</span>
 </div>
 </article>
 
