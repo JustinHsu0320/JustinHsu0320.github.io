@@ -317,17 +317,26 @@ footer [data-btn=secondary]:hover{border-color:#C9D3E6!important;color:#C9D3E6!i
 </div>
 </div>
 <div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 12px; justify-content: center">
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-02　系統邊界</span>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
-<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">門市・客服人員</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">客服立案系統</span>
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-02　地端系統架構</span>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #16202E">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><span style="border: 1.5px solid #16202E; padding: 8px 12px; background: #F3F1EC">門市・客服人員</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 8px 12px">HTTPS 入口・VIP 主備</span></div>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>HAProxy 分流到兩台</span></div>
+<div style="border: 2px solid #2F5BD3; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700; color: #2F5BD3">AP 兩台・應用層</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px"><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">HAProxy（TLS）</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">Vue 前端</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">Go API</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">排程・worker</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">KeyDB 佇列</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px">
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>案件流轉與派工</span><span style="font-size: 12px; color: #4A5566">排程與 worker 推進</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>門市主檔</span><span style="font-size: 12px; color: #4A5566">每日 SFTP 匯入</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>郵件同步</span><span style="font-size: 12px; color: #4A5566">Graph API，每 5 分鐘</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>品保系統對接</span><span style="font-size: 12px; color: #4A5566">雙向交換，失敗重試</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>電話系統查詢</span><span style="font-size: 12px; color: #4A5566">3CX 來電辨識</span></span>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">案件流轉與派工</span>
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">門市主檔</span>
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">郵件同步</span>
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">品保系統對接</span>
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">電話系統查詢</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>經 PgBouncer 連線池（讀寫／唯讀）</span></div>
+<div style="border: 1.5px solid #16202E; background: #F3F1EC; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700">DB 三台・資料層</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px"><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">PostgreSQL（Patroni＋etcd）</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">PgBouncer・keepalived VIP</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">ScyllaDB 郵件附件</span></div>
+</div>
 </div>
 </div>
 </article>
