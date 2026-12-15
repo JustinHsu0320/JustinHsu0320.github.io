@@ -353,16 +353,27 @@ footer [data-btn=secondary]:hover{border-color:#C9D3E6!important;color:#C9D3E6!i
 </div>
 </div>
 <div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-03　雙路由</span>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
-<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">各業務系統</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 1.5px solid #16202E; padding: 10px 12px">API／SMTP 收件</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 1.5px solid #16202E; padding: 10px 12px">RabbitMQ</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">Go Worker</span>
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-03　地端系統架構</span>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #16202E">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><span style="border: 1.5px solid #16202E; padding: 8px 12px; background: #F3F1EC">各部門系統・管理後台</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 8px 12px">HAProxy</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 8px 12px">Go API（JWT Token）</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><span style="border: 1.5px solid #16202E; padding: 8px 12px; background: #F3F1EC">SQL Server 等舊系統</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 8px 12px">SMTP 收件 2525</span></div>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>收件先進佇列，立即回應</span></div>
+<div style="border: 1.5px solid #16202E; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700">RabbitMQ・三段佇列</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 12px"><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">主佇列</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">延遲重試 1、2、4、8、16 秒</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">死信佇列</span></div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">公司網域 → Microsoft Graph</span>
-<span style="border: 1.5px dashed #2F5BD3; padding: 10px 12px">外部網域 → SendGrid</span>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>Worker 取件</span></div>
+<div style="border: 2px solid #2F5BD3; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700; color: #2F5BD3">Go Worker・MailRouter 依寄件網域分流</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px">
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>公司網域 → Microsoft Graph</span><span style="font-size: 12px; color: #4A5566">OAuth 2.0，寄件者各綁 App</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>外部網域 → SendGrid</span><span style="font-size: 12px; color: #4A5566">金鑰集中保管，部門不經手</span></span>
+</div>
+</div>
+<div style="border: 1.5px solid #16202E; background: #F3F1EC; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700">資料層・獨立叢集</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px"><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">PostgreSQL（讀寫／唯讀）</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">KeyDB 狀態快取</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">附件磁碟區</span></div>
+</div>
 </div>
 </div>
 </article>
