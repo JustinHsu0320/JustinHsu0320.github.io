@@ -387,20 +387,29 @@ footer [data-btn=secondary]:hover{border-color:#C9D3E6!important;color:#C9D3E6!i
 <span style="font-size: 13px; color: #4A5566">同系列：地端私有化 RAG 客服，首字 2.9 秒、語音首聲 4.1 秒。</span>
 </div>
 <div style="padding: clamp(20px, 3vw, 40px); border-left: 1.5px solid #16202E; display: flex; flex-direction: column; gap: 16px; justify-content: center">
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-04　一輪對話的路徑</span>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">
-<span style="border: 1.5px solid #16202E; padding: 10px 12px; background: #F3F1EC">客服工作台／對話元件</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 2px solid #2F5BD3; padding: 10px 12px; color: #2F5BD3; font-weight: 700">Agent Runtime</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 1.5px dashed #B8402A; padding: 10px 12px; color: #B8402A">出口檢查：個資換代號</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 1.5px solid #16202E; padding: 10px 12px">LLM 閘道</span><span aria-hidden="true" style="color: #2F5BD3">→</span>
-<span style="border: 1.5px solid #16202E; padding: 10px 12px">Bedrock／OpenAI</span>
+<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">詳圖 A-04　雲端系統架構</span>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #16202E">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 10px"><span style="border: 1.5px solid #16202E; padding: 8px 12px; background: #F3F1EC">客服工作台</span><span style="border: 1.5px solid #16202E; padding: 8px 12px; background: #F3F1EC">嵌入式對話元件（SSE）</span></div>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>使用者權杖＋對話編號</span></div>
+<div style="border: 2px solid #2F5BD3; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700; color: #2F5BD3">Agent Runtime・OpenAI Agents SDK・跑在 EKS</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px">
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>MCP 權杖一輪一張</span><span style="font-size: 12px; color: #4A5566">向 AOP 換發，5 分鐘到期</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>欄位分級過濾</span><span style="font-size: 12px; color: #4A5566">沒分級的欄位不回傳</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>代號表 AES-256-GCM</span><span style="font-size: 12px; color: #4A5566">跨輪保存 30 天</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>撤銷即停</span><span style="font-size: 12px; color: #4A5566">登出或撤權就中止這一輪</span></span>
+<span style="border: 1.5px dashed #2F5BD3; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; background: #FBFAF7"><span>每人配額</span><span style="font-size: 12px; color: #4A5566">每分鐘輪數、同時 2 輪</span></span>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566">
-<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">MCP 權杖一輪一張</span>
-<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">欄位分級過濾</span>
-<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">代號表 AES-256-GCM</span>
-<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">撤銷即停</span>
-<span style="border: 1px solid rgba(22,32,46,0.4); padding: 6px 10px">每人配額</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; padding-left: 14px; font-size: 12px; color: #2F5BD3"><span aria-hidden="true" style="font-size: 16px; line-height: 1">↓</span><span>工具與模型分兩條路出去</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<div style="flex: 1 1 160px; border: 1.5px solid #16202E; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; font-weight: 700">工具</span><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px"><span style="border: 1.5px solid #16202E; padding: 5px 7px; background: #FBFAF7">aop-mcp</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 5px 7px; background: #FBFAF7">Go API</span></div><span style="font-size: 12px; color: #4A5566">每次呼叫再換一張 API 權杖</span></div>
+<div style="flex: 1.8 1 320px; border: 1.5px solid #16202E; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; font-weight: 700">模型</span><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px"><span style="border: 1.5px dashed #B8402A; padding: 5px 7px; color: #B8402A; background: #FBFAF7">出口檢查</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 5px 7px; background: #FBFAF7">LLM 閘道</span><span aria-hidden="true" style="color: #2F5BD3">→</span><span style="border: 1.5px solid #16202E; padding: 5px 7px; background: #FBFAF7">Bedrock／OpenAI</span></div><span style="font-size: 12px; color: #4A5566">送出前把個資換成代號，漏網的擋下</span></div>
+</div>
+<div style="border: 1.5px solid #16202E; background: #F3F1EC; padding: 10px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px">
+<span style="font-size: 12px; font-weight: 700">資料層・ElastiCache Valkey</span>
+<span style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px"><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">代號表（加密）</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">配額計數</span><span style="border: 1px solid rgba(22,32,46,0.35); padding: 3px 8px; background: #FBFAF7">撤銷事件訂閱</span></span>
+</div>
 </div>
 <span style="font-size: 13px; color: #4A5566">註：模型只看得到代號，例如 ⟦P:NAME:1⟧，看不到真實姓名與電話。</span>
 </div>
