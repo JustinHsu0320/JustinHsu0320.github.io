@@ -43,6 +43,27 @@ footer [data-btn=secondary]:hover{border-color:#C9D3E6!important;color:#C9D3E6!i
 @media (max-width: 640px){.thead{display:none!important}#skills li{padding:1px 8px!important;letter-spacing:-.01em}#skills ul{gap:5px!important}}
 @media (max-width: 520px){.tblock{grid-template-columns:1fr!important}.tblock>div{border-right:0!important}}
 @media (max-width: 1099px){[data-flow]{flex-direction:column!important}[data-flow]>[aria-hidden]{transform:rotate(90deg)}}
+#top{container:hero / inline-size}
+@container hero (max-width:1039.98px){#top>div:first-child{border-right:0!important;border-bottom:1.5px solid #16202E}}
+.ctx{container:ctx / inline-size}
+.ctx-stage{position:relative;max-width:544px;margin:0 auto;aspect-ratio:544/430;border-bottom:1.5px solid #16202E}
+.ctx-stage img{position:absolute;left:50%;bottom:0;height:100%;width:auto;transform:translateX(-50%);display:block}
+.ctx-box{position:absolute;box-sizing:border-box;width:136px}
+.ctx-1,.ctx-2{left:0}.ctx-3,.ctx-4{right:0}.ctx-1,.ctx-3{top:12.1%}.ctx-2,.ctx-4{top:40.9%}
+.ctx-lead{position:absolute;border-top:1.5px dashed #2F5BD3}
+.ctx-lead::after{content:"";position:absolute;top:-4px;width:7px;height:7px;border-radius:50%;background:#2F5BD3}
+.ctx-l1,.ctx-l3{top:calc(12.1% + 42px)}.ctx-l2,.ctx-l4{top:calc(40.9% + 42px)}
+.ctx-l1{left:136px;right:calc(62.7% + 6px)}.ctx-l2{left:136px;right:calc(60.5% + 8px)}
+.ctx-l3{right:136px;left:calc(62.7% + 6px)}.ctx-l4{right:136px;left:calc(60.5% + 8px)}
+.ctx-l1::after,.ctx-l2::after{right:-3px}.ctx-l3::after,.ctx-l4::after{left:-3px}
+@container ctx (max-width:503px){
+.ctx-stage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;aspect-ratio:auto;border-bottom:0}
+.ctx-stage img{position:static;grid-column:1/-1;justify-self:center;width:min(72%,270px);height:auto;transform:none;margin-bottom:6px;border-bottom:1.5px solid #16202E}
+.ctx-box{position:static;width:auto}
+.ctx-lead{display:none}
+.ctx-name{margin-top:12px}
+}
+@container ctx (max-width:279px){.ctx-stage{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"許順筌","alternateName":"Justin Hsu","jobTitle":"Solution Architect","url":"https://justinhsu0320.github.io/","email":"mailto:howareu520@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Taipei","addressCountry":"TW"},"sameAs":["https://github.com/JustinHsu0320","https://www.linkedin.com/in/justin-hsu-45138a170/"]}
@@ -91,36 +112,35 @@ footer [data-btn=secondary]:hover{border-color:#C9D3E6!important;color:#C9D3E6!i
 </div>
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px; color: #4A5566">歡迎技術交流與合作　·　台北／可遠端</div>
 </div>
-<div style="padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<div style="padding: clamp(24px, 4vw, 48px) clamp(24px, calc(10vw - 96px), 48px); display: flex; flex-direction: column; gap: 20px; justify-content: center">
 <div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.1em; color: #4A5566"><span>系統脈絡圖 SYSTEM CONTEXT</span><span>比例 1 : 1</span></div>
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(72px, 0.6fr) minmax(0, 1fr); gap: 20px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 28px">
-<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div class="ctx">
+<div class="ctx-stage">
+<img src="assets/portrait.webp" width="645" height="860" alt="許順筌">
+<div class="ctx-box ctx-1" style="border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 8px">
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">01 商務</div>
-<div style="font-size: 14px; line-height: 1.6">售前顧問<br>行銷與內容</div>
-<span aria-hidden="true" style="position: absolute; right: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+<div style="font-size: 14px; line-height: 1.6; white-space: nowrap">售前顧問<br>行銷與內容</div>
 </div>
-<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div class="ctx-box ctx-2" style="border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 8px">
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">02 設計</div>
-<div style="font-size: 14px; line-height: 1.6">解決方案架構<br>UI/UX</div>
-<span aria-hidden="true" style="position: absolute; right: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+<div style="font-size: 14px; line-height: 1.6; white-space: nowrap">解決方案架構<br>UI/UX</div>
 </div>
-</div>
-<div style="border: 2px solid #16202E; background: #16202E; color: #F3F1EC; padding: 18px 6px; text-align: center; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Noto Sans TC', sans-serif; font-size: 18px; font-weight: 900; letter-spacing: 0.02em; white-space: nowrap">許順筌</span>
-<span style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; letter-spacing: 0.06em; color: #C9D3E6">解決方案架構師</span>
-</div>
-<div style="display: flex; flex-direction: column; gap: 28px">
-<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div class="ctx-box ctx-3" style="border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 8px">
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">03 建造</div>
-<div style="font-size: 14px; line-height: 1.6">後端・前端<br>AI agent</div>
-<span aria-hidden="true" style="position: absolute; left: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+<div style="font-size: 14px; line-height: 1.6; white-space: nowrap">後端・前端<br>AI agent</div>
 </div>
-<div style="position: relative; border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 10px">
+<div class="ctx-box ctx-4" style="border: 1.5px solid #16202E; background: #FBFAF7; padding: 10px 8px">
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; font-weight: 700; color: #2F5BD3; letter-spacing: 0.08em">04 營運</div>
-<div style="font-size: 14px; line-height: 1.6">雲端・地端 HA<br>專案管理・資訊部</div>
-<span aria-hidden="true" style="position: absolute; left: -22px; top: 50%; width: 20px; border-top: 1.5px dashed #2F5BD3"></span>
+<div style="font-size: 14px; line-height: 1.6; white-space: nowrap">雲端・地端 HA<br>專案管理・資訊部</div>
 </div>
+<span aria-hidden="true" class="ctx-lead ctx-l1"></span>
+<span aria-hidden="true" class="ctx-lead ctx-l2"></span>
+<span aria-hidden="true" class="ctx-lead ctx-l3"></span>
+<span aria-hidden="true" class="ctx-lead ctx-l4"></span>
+</div>
+<div class="ctx-name" style="display: flex; justify-content: center">
+<span style="display: flex; align-items: center; padding: 9px 18px; border: 1.5px solid #16202E; background: #16202E; color: #F3F1EC; font-weight: 900; letter-spacing: 0.04em">許順筌</span>
+<span style="display: flex; align-items: center; padding: 9px 18px; border: 1.5px solid #16202E; border-left: 0; background: #FBFAF7; font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 13px">解決方案架構師</span>
 </div>
 </div>
 <div style="font-family: 'IBM Plex Mono', 'Noto Sans TC', monospace; font-size: 12px; color: #4A5566; border-top: 1px solid rgba(22,32,46,0.25); padding-top: 12px">4 組・11 個角色・明細見零件表</div>
